@@ -1,0 +1,27 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "nodej"
+  ],
+  "homepage": "https://github.com/vovannamworkspace/blog.nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/vovannamworkspace/blog.nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vovannamworkspace/blog.nodejs.git"
+  },
+  "license": "ISC",
+  "author": "Nam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --inspect index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
